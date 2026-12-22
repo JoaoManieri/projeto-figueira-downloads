@@ -5,21 +5,25 @@ bibliotecas e fontes estão em [LICENCAS.txt](LICENCAS.txt), que também vai den
 
 ## Música
 
+**Alexander Nakarada** ([creatorchords.com](https://creatorchords.com)), licença
+[Creative Commons Atribuição 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- [Kingsfall](https://creatorchords.com/music/kingsfall/), o tema do jogo
+- [Mjolnir](https://creatorchords.com/music/mjolnir/), na luta com chefe
+
 **Kevin MacLeod** (incompetech.com), licença
 [Creative Commons Atribuição 4.0](https://creativecommons.org/licenses/by/4.0/):
 
-- [Thatched Villagers](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100720)
-- [Midnight Tale](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900004)
 - [Heroic Age](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848)
 - [Five Armies](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100875)
 
-Alterações: convertidas para OGG, sem o silêncio do começo e do fim e com o volume igualado;
-"Thatched Villagers" termina com fade-out.
+Alterações nas quatro: convertidas para OGG, sem o silêncio do começo e do fim e com o volume igualado;
+"Kingsfall" termina com fade-out.
 
 Domínio público (CC0), do [OpenGameArt.org](https://opengameart.org):
 
-- RandomMind: Medieval: Exploration, Harvest Season, The Bard's Tale, Battle, Victory Theme e Defeat Theme
-- DST: GrassLands Theme
+- RandomMind: Medieval: Battle, Victory Theme e Defeat Theme
+- Juhani Junkala (SubspaceAudio): Epic Boss Battle
 - Spring Spring: War Theme
 - MintoDog: Hope (Orchestral battle music)
 - Wolfgang_: Battle Theme
@@ -83,4 +87,4 @@ Domínio público (CC0).
 Do [OpenGameArt.org](https://opengameart.org): rubberduck; CoMiGo, lentikula e Kronbits (compilação de
 untamedpixels); artisticdude; HaelDB; exewin; EmoPreben; ignasd; bart; Jan Schupke (vehicle); musheran.
 
-Do [Freesound](https://freesound.org): 000600, 2create, adamgryu, adharca, AlanCat, alegemaate, Alex\_hears\_things, Ali\_6868, ALLANZ10D, ani\_music, AslakHostaker, Assetsmith, ATG142, AudioPapkin, aurelien.leveque, Aurelon, bajko, bastipictures, Bertsz, bevibeldesign, Blankened, bone666138, BranndyBottle, braqoon, Breviceps, brktkrgll, bspiller5, canberries4, CAT-FOX\_ALEX, cgero88, colorsCrimsonTears, courtneyeck, craigsmith, cribbler, DasWaff, DBlover, denao270, draftcraft, DustyWind, DylanTheFish, eben-frostey, ecfike, egomassive, Electroviolence, Elements-Library, ethanchase7744, falcospizaetus, FALL-E, Fission9, florianreichelt, GameWithBepis, greyfeather, GrimGrum, hnhnh, hz37, IENBA, iwanPlays, j\_p\_higgins, JoeDinesSound, JoelAudio, JohannWard, Josh74000MC, jsabcyan, Julien\_Matthey, juryduty, kasparsj, Kastenfrosch, kevinkace, Kinoton, kirmm, Kreastricon62, Kronek9, kyles, lennartgreen, leonelmail, lextrack, LilMati, Logicogonist, LookIMadeAThing, lori.mortimer, lotteria001, LucasDuff, Mafon2, magnuswaker, marlonnnnnn, matthewHoldenSound, mattpavone, METKIR, MirandaER, misosound, msavioti, mvVoiceActing, NachtmahrTV, NearTheAtmoshphere, nekoninja, NeoSpica, newagesoup, newlocknew, NickTayloe, NIKOKnecht, Olichite, omerbhatti34, Patrick\_Corra, Paul368, perspektywa\_tn, petebuchwald, PorkMuncher, pseudonymian, Pól, qubodup, Qvantor, raubana, Rehanjo, Relenzo2, Rickplayer, RMSound, RobHorror240, Sacha.Julien, Sadiquecat, Selulance, shatterstars, Sheyvan, SnowFightStudios, SoundBiterSFX, Spennnyyy, Squirrel\_404, sunflora, Takkyi, thatonecode, thebestmaker, TheBuilder15, theoneandtruelybitch, timbreknight, tomf\_, tothrec2, Twisted\_Euphoria, uagadugu, VKProduktion, vonz, Vrymaa, Wigglesworth, wilhellboy, wjl, XfiXy8, xkeril, Za-Games e um usuário que apagou a conta.
+Do [Freesound](https://freesound.org): 000600, 2create, 999999990, adamgryu, adharca, Aegersum, AlanCat, alegemaate, Alex\_hears\_things, Ali\_6868, ALLANZ10D, ani\_music, AslakHostaker, Assetsmith, ATG142, AudioPapkin, Aurelon, bajko, bastipictures, Bertsz, bevibeldesign, bone666138, BranndyBottle, braqoon, Breviceps, brktkrgll, bspiller5, canberries4, CAT-FOX\_ALEX, cgero88, colorsCrimsonTears, courtneyeck, craigsmith, cribbler, danielpodlovics, DasWaff, DBlover, discofield, draftcraft, DylanTheFish, eben-frostey, ecfike, egomassive, el\_boss, Electroviolence, Elements-Library, elynch0901, EpicSoundEffects, ethanchase7744, falcospizaetus, FALL-E, Fission9, florianreichelt, GameWithBepis, greyfeather, GrimGrum, hello\_flowers, hnhnh, hz37, iampagan, IENBA, itinerantmonk108, iwanPlays, j\_p\_higgins, JoeDinesSound, JohannWard, JohnBuhr, jsabcyan, Julien\_Matthey, kasparsj, Kastenfrosch, kevinkace, kirmm, Kreastricon62, Kronek9, kyles, lennartgreen, leonelmail, lextrack, LilMati, Littlebrojay, Logicogonist, LookIMadeAThing, lori.mortimer, lotteria001, loudernoises, LucasDuff, Lydmakeren, Mafon2, magnuswaker, marlonnnnnn, matthewHoldenSound, mattpavone, METKIR, micahlg, michorvath, MirandaER, MissCellany, modusmogulus, MrFossy, mrickey13, msavioti, mvVoiceActing, NachtmahrTV, NearTheAtmoshphere, NeoSpica, newagesoup, newlocknew, NickTayloe, NIKOKnecht, noahpardo, Nomagician, Olichite, omerbhatti34, OwlStorm, Patrick\_Corra, Paul368, perspektywa\_tn, petebuchwald, PorkMuncher, pseudonymian, qubodup, Qvantor, raubana, Rehanjo, Relenzo2, Rickplayer, RMSound, RobHorror240, RutgerMuller, Sacha.Julien, Sadiquecat, saturdaysoundguy, Sclolex, Selulance, shatterstars, Sheyvan, SnowFightStudios, SoundBiterSFX, soundmast123, Spennnyyy, Squirrel\_404, starkvind, sunflora, Takkyi, thatonecode, The\_Real\_Not\_Important, TheBuilder15, theoneandtruelybitch, timbreknight, tomf\_, tothrec2, Twisted\_Euphoria, uagadugu, unfa, vdovitsky, VKProduktion, vmgraw, vonz, Vrymaa, vykroft, Wenpire, Wigglesworth, wilhellboy, wjl, XfiXy8, xkeril e um usuário que apagou a conta.

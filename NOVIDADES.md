@@ -7,6 +7,10 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Conta:** agora o jogo pede uma conta, com nome, data de nascimento, e-mail, nick e senha. Os outros jogadores só veem o seu nick, e dá para trocá-lo depois. Marque "Lembrar neste computador" para entrar direto.
 - **Histórico:** cada partida que termina fica guardada, com vitória, ouro, abates, dano e o melhor jogador. Partidas contra bots contam à parte.
 - **Menu novo:** mais escuro, com fotos novas que trocam sozinhas, e ajustado ao tamanho da janela.
+- **Interface nova na partida:** a barra do herói, o placar do topo, o minimapa, a loja, o inventário, o cofre, o placar e o fim de partida foram redesenhados, com ícones novos para as magias e os cajados. No inventário, o seu herói aparece em 3D com o que está vestindo.
+- **Tamanho da HUD:** escolha entre Pequena, Normal, Grande e Muito grande, ou ajuste fino. Na partida, vá em Esc, Configurações, Interface e veja a tela mudar enquanto escolhe.
+- **Mapa novo:** o minimapa e o mapa grande (tecla M) agora são a arena pintada vista de cima, com ícones novos, o retrato de cada herói e os nomes dos lugares. A árvore que cai ou queima some do mapa.
+- **Cofre:** o dragão saiu das compras.
 - **Configurações no menu:** áudio, vídeo, controles e interface, sem precisar entrar numa partida.
 - **Começo da partida online:** agora ela só começa quando o mapa carregou para todos, dos dois lados. A tela de carregamento mostra quem falta, e uma contagem de 3, 2, 1 larga todo mundo junto, com o relógio e as ondas no zero.
 - **Sala:** a partida precisa de alguém (ou um bot) em cada reino, e a sala diz o que falta para começar. Se alguém sai ou trava no carregamento, os outros não ficam mais presos esperando.
@@ -17,6 +21,9 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Linux:** agora o jogo abre pelo `figueira.sh`, que evita engasgos quando um aparelho USB reconecta.
 - **Loja e inventário:** abrem e respondem mais rápido.
 - **Atualização automática:** a partir desta versão, o jogo baixa a próxima sozinho. O andamento aparece no botão "Buscar jogo"; no fim, é só clicar em "Reiniciar".
+- **Música de chefe:** quando a luta com um chefe começa, entra uma música de guerra, com uma transição suave. Com o chefe vencido, ela vai sumindo e volta o tema do jogo.
+- **Tema do jogo:** uma música nova, triste e épica, acompanha a partida fora das lutas.
+- **Sons:** 43 sons novos e mais realistas: espadas, escudos, arcos, passos, tropas, fogo, pedra, raio, torres, golem, dragão, forja, caverna e túneis.
 
 ## 21/12/2026 (noite)
 
