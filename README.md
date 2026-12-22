@@ -5,12 +5,12 @@ castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, 
 
 ## Baixar
 
-**Versão 0.1.0-0d714b2**, de 22/12/2026
+**Versão 0.1.0-20702ec**, de 22/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-0d714b2/figueira-0.1.0-0d714b2-windows.zip) | 267 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-0d714b2/figueira-0.1.0-0d714b2-linux.tar.gz) | 257 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-20702ec/figueira-0.1.0-20702ec-windows.zip) | 278 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-20702ec/figueira-0.1.0-20702ec-linux.tar.gz) | 269 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -56,8 +56,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-a0e3a19b073b8798820e467a3bf920d8ea422fd8a0770a83667068a872e1d45e  figueira-0.1.0-0d714b2-windows.zip
-9939d2cfeb11441a68663a60ef4ad8b747ec410821363eebf837d6ec26ba7235  figueira-0.1.0-0d714b2-linux.tar.gz
+6ae9545e8ae50ddbcbbedf43b012de89679e946686e8a8c3a479b9ce8efd0de3  figueira-0.1.0-20702ec-windows.zip
+5f2579204166aed392d040cff7c76fea4bfceec59a78e98d8ab49d4c0aeac6ec  figueira-0.1.0-20702ec-linux.tar.gz
 ```
 
 ## Achou um bug?
