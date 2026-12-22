@@ -4,6 +4,12 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
 ## 22/12/2026
 
+- **Conta:** agora o jogo pede uma conta, com nome, data de nascimento, e-mail, nick e senha. Os outros jogadores só veem o seu nick, e dá para trocá-lo depois. Marque "Lembrar neste computador" para entrar direto.
+- **Histórico:** cada partida que termina fica guardada, com vitória, ouro, abates, dano e o melhor jogador. Partidas contra bots contam à parte.
+- **Menu novo:** mais escuro, com fotos novas que trocam sozinhas, e ajustado ao tamanho da janela.
+- **Configurações no menu:** áudio, vídeo, controles e interface, sem precisar entrar numa partida.
+- **Começo da partida online:** agora ela só começa quando o mapa carregou para todos, dos dois lados. A tela de carregamento mostra quem falta, e uma contagem de 3, 2, 1 larga todo mundo junto, com o relógio e as ondas no zero.
+- **Sala:** a partida precisa de alguém (ou um bot) em cada reino, e a sala diz o que falta para começar. Se alguém sai ou trava no carregamento, os outros não ficam mais presos esperando.
 - **Desempenho:** o jogo ficou mais leve, principalmente nas batalhas com muitas tropas. No Muito baixo a placa de vídeo trabalha cerca de um quarto a menos.
 - **Sem travadas na luta:** a primeira magia de cada elemento, a chegada dos chefes e a primeira tropa de cada tipo não congelam mais o jogo.
 - **Segurar o FPS:** se a partida ficar abaixo de 60 FPS por alguns segundos, o jogo alivia o visual sozinho e devolve quando sobrar folga. Dá para desligar nas configurações de vídeo.

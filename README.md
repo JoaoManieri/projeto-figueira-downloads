@@ -5,12 +5,12 @@ castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, 
 
 ## Baixar
 
-**Versão 0.1.0-20702ec**, de 22/12/2026
+**Versão 0.1.0-d50e28c**, de 22/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-20702ec/figueira-0.1.0-20702ec-windows.zip) | 278 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-20702ec/figueira-0.1.0-20702ec-linux.tar.gz) | 269 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d50e28c/figueira-0.1.0-d50e28c-windows.zip) | 279 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d50e28c/figueira-0.1.0-d50e28c-linux.tar.gz) | 270 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -30,6 +30,12 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 ### 22/12/2026
 
+- **Conta:** agora o jogo pede uma conta, com nome, data de nascimento, e-mail, nick e senha. Os outros jogadores só veem o seu nick, e dá para trocá-lo depois. Marque "Lembrar neste computador" para entrar direto.
+- **Histórico:** cada partida que termina fica guardada, com vitória, ouro, abates, dano e o melhor jogador. Partidas contra bots contam à parte.
+- **Menu novo:** mais escuro, com fotos novas que trocam sozinhas, e ajustado ao tamanho da janela.
+- **Configurações no menu:** áudio, vídeo, controles e interface, sem precisar entrar numa partida.
+- **Começo da partida online:** agora ela só começa quando o mapa carregou para todos, dos dois lados. A tela de carregamento mostra quem falta, e uma contagem de 3, 2, 1 larga todo mundo junto, com o relógio e as ondas no zero.
+- **Sala:** a partida precisa de alguém (ou um bot) em cada reino, e a sala diz o que falta para começar. Se alguém sai ou trava no carregamento, os outros não ficam mais presos esperando.
 - **Desempenho:** o jogo ficou mais leve, principalmente nas batalhas com muitas tropas. No Muito baixo a placa de vídeo trabalha cerca de um quarto a menos.
 - **Sem travadas na luta:** a primeira magia de cada elemento, a chegada dos chefes e a primeira tropa de cada tipo não congelam mais o jogo.
 - **Segurar o FPS:** se a partida ficar abaixo de 60 FPS por alguns segundos, o jogo alivia o visual sozinho e devolve quando sobrar folga. Dá para desligar nas configurações de vídeo.
@@ -56,8 +62,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-6ae9545e8ae50ddbcbbedf43b012de89679e946686e8a8c3a479b9ce8efd0de3  figueira-0.1.0-20702ec-windows.zip
-5f2579204166aed392d040cff7c76fea4bfceec59a78e98d8ab49d4c0aeac6ec  figueira-0.1.0-20702ec-linux.tar.gz
+33fb3de94e5d19b34d329ed7338487191c129936ef1009a1aadd894049482cd2  figueira-0.1.0-d50e28c-windows.zip
+f4e281eeb8507d680863100029560f9f1757030f51ddec95d91d3407faa8381a  figueira-0.1.0-d50e28c-linux.tar.gz
 ```
 
 ## Achou um bug?
