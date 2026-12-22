@@ -1,0 +1,48 @@
+# Novidades do Projeto Figueira
+
+O que mudou em cada build, para quem joga. A mais nova fica em cima.
+
+## 22/12/2026
+
+- **Desempenho:** o jogo ficou mais leve, principalmente nas batalhas com muitas tropas. No Muito baixo a placa de vídeo trabalha cerca de um quarto a menos.
+- **Sem travadas na luta:** a primeira magia de cada elemento, a chegada dos chefes e a primeira tropa de cada tipo não congelam mais o jogo.
+- **Segurar o FPS:** se a partida ficar abaixo de 60 FPS por alguns segundos, o jogo alivia o visual sozinho e devolve quando sobrar folga. Dá para desligar nas configurações de vídeo.
+- **Carregamento:** a tela "Carregando…" não fica mais parada para sempre em alguns computadores, entrar na partida ficou mais rápido e o download diminuiu.
+- **Linux:** agora o jogo abre pelo `figueira.sh`, que evita engasgos quando um aparelho USB reconecta.
+- **Loja e inventário:** abrem e respondem mais rápido.
+
+## 21/12/2026 (noite)
+
+- **Cristal do reino:** o objetivo agora é o cristal, na praça do castelo. Derrube as duas torres, abra a muralha ou o portão e quebre o cristal inimigo para vencer.
+- **Castelo:** a loja e a forja ficam lado a lado na praça, e o portão se abre para a passagem das tropas.
+- **Dia e noite:** a partida alterna cinco minutos de dia e cinco de noite, com janelas e lanternas acesas. A caverna da Pedra acompanha.
+- **Qualidade automática:** na primeira abertura o jogo mede o seu computador e escolhe a qualidade gráfica. Dá para refazer nas configurações de vídeo.
+- **Desempenho:** os modelos ocupam bem menos memória de vídeo, o que ajuda placas de 2 GB.
+- **Câmera do aliado:** enquanto você espera para renascer, a câmera segue um aliado vivo. Clique ou aperte Espaço para trocar.
+- **Cajado de Pedra:** segure o Shift para carregar o impulso e ir mais longe (recarga de 2 s). A Barreira de pedra agora barra todos: heróis, tropas e chefes.
+- **Cajado de Raio:** o ataque básico não atravessa mais paredes ao saltar de um inimigo para outro.
+
+## 21/12/2026
+
+- **Modo 3 contra 3:** quem hospeda escolhe entre 2x2 e 3x3, e dá para jogar contra bots nos dois.
+- **Ultimates:** cada cajado elemental ganhou a sua, na tecla R.
+- **Loja:** amuletos dos quatro elementos e Amuletos de Choque, junto com o acerto crítico.
+- **Cajado de Raio:** o ataque básico agora salta entre inimigos próximos, e a Tempestade virou uma nuvem que chove raios.
+- **Templos da Pedra e do Gelo:** ficam abertos a partida inteira, com guardas que soltam um item antes do chefe.
+- **Combate:** o rolamento interrompe qualquer golpe, e segurar o botão continua atacando.
+- **Tropas:** guarda blindado e arqueiro com modelos novos. Golens e guardas reagem a quem bate neles.
+- **Visual:** o fogo foi refeito em todo o jogo.
+- **Vídeo:** qualidade gráfica com predefinições, de Muito baixo a Ultra.
+- **Online:** a tela de carregamento mostra quem ainda falta carregar e avisa se o servidor parar de responder.
+- **Correção:** os botões "Entrar neste reino" e "+ Bot" do lobby voltaram a funcionar.
+- **Windows:** o jogo passou a usar Vulkan, para tentar resolver o congelamento no começo do carregamento.
+
+## 20/12/2026
+
+- **Castelo:** refeito, com pátio, feira, ponte e cachoeira.
+- **Templo da Pedra:** visual novo e caminhos mais largos.
+- **Visual:** cores mais vivas e menos névoa no mapa.
+- **Torres:** atiram mais rápido e miram primeiro em quem está atacando.
+- **Cajados:** o passo do relâmpago recarrega em 1,5 s (eram 6 s) e o impulso de pedra não tem mais recarga.
+- **Som:** música da partida mais baixa e mais tranquila.
+- **Desempenho:** batalhas mais leves para a placa de vídeo e o processador.
