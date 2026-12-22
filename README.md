@@ -5,15 +5,15 @@ castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, 
 
 ## Baixar
 
-**Versão 0.1.0-d2409c3**, de 22/12/2026
+**Versão 0.1.0-0d714b2**, de 22/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d2409c3/figueira-0.1.0-d2409c3-windows.zip) | 267 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d2409c3/figueira-0.1.0-d2409c3-linux.tar.gz) | 257 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-0d714b2/figueira-0.1.0-0d714b2-windows.zip) | 267 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-0d714b2/figueira-0.1.0-0d714b2-linux.tar.gz) | 257 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
-precisam estar na mesma versão.
+precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
 
 ## Como abrir
 
@@ -36,6 +36,7 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Carregamento:** a tela "Carregando…" não fica mais parada para sempre em alguns computadores, entrar na partida ficou mais rápido e o download diminuiu.
 - **Linux:** agora o jogo abre pelo `figueira.sh`, que evita engasgos quando um aparelho USB reconecta.
 - **Loja e inventário:** abrem e respondem mais rápido.
+- **Atualização automática:** a partir desta versão, o jogo baixa a próxima sozinho. O andamento aparece no botão "Buscar jogo"; no fim, é só clicar em "Reiniciar".
 
 ### 21/12/2026 (noite)
 
@@ -55,8 +56,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-da39aec3b0ee2408cc70a8b52aa5ad082d31d0378a2aecffc9c78aad88734005  figueira-0.1.0-d2409c3-windows.zip
-cacc5cea78f88fc41c0de4d447712ccfee9760cf23ed8b3b2affb41a2fb3cb44  figueira-0.1.0-d2409c3-linux.tar.gz
+a0e3a19b073b8798820e467a3bf920d8ea422fd8a0770a83667068a872e1d45e  figueira-0.1.0-0d714b2-windows.zip
+9939d2cfeb11441a68663a60ef4ad8b747ec410821363eebf837d6ec26ba7235  figueira-0.1.0-0d714b2-linux.tar.gz
 ```
 
 ## Achou um bug?
@@ -64,7 +65,8 @@ cacc5cea78f88fc41c0de4d447712ccfee9760cf23ed8b3b2affb41a2fb3cb44  figueira-0.1.0
 [Abra uma issue](https://github.com/JoaoManieri/projeto-figueira-downloads/issues) contando o que aconteceu e a versão, que aparece no canto do menu.
 Não anexe a pasta de registros do jogo: ela tem apelidos, o código da sala e dados do computador.
 
-Os registros ficam só no seu computador. Ao jogar online, o apelido, o herói e os dados da partida
+Os registros ficam só no seu computador. Ao abrir o menu, o jogo consulta esta página para saber se há
+versão nova. Ao jogar online, o apelido, o herói e os dados da partida
 passam pelo servidor do jogo, que também vê o seu endereço IP.
 
 ## Créditos

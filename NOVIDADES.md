@@ -10,6 +10,7 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Carregamento:** a tela "Carregando…" não fica mais parada para sempre em alguns computadores, entrar na partida ficou mais rápido e o download diminuiu.
 - **Linux:** agora o jogo abre pelo `figueira.sh`, que evita engasgos quando um aparelho USB reconecta.
 - **Loja e inventário:** abrem e respondem mais rápido.
+- **Atualização automática:** a partir desta versão, o jogo baixa a próxima sozinho. O andamento aparece no botão "Buscar jogo"; no fim, é só clicar em "Reiniciar".
 
 ## 21/12/2026 (noite)
 
