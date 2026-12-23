@@ -2,6 +2,34 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 23/12/2026
+
+- **Castelo novo:** o castelo de cada reino foi refeito em pedra escura, com torres de telhado pontudo, um rio em curva em volta e a ponte como entrada. O pátio ganhou praça, jardim com a figueira dourada, loja e ferraria novas, e o salão tem trono, cofre e teto alto.
+- **Portão do castelo:** a muralha do castelo não quebra mais. Para chegar ao cristal é preciso derrubar o portão, e ele cai de verdade. A muralha externa do reino continua quebrando como antes.
+- **Quartel fora do castelo:** as tropas agora saem do quartel, ao lado da estrada, e chegam um pouco mais cedo à luta.
+- **Torres de defesa novas,** no mesmo estilo do castelo, que desabam em poeira quando caem.
+- **Acampamentos goblins:** um de cada lado do mapa, no meio da mata. Três goblins e um chefe dão ouro a quem os derruba, e um bônus para os heróis que limpam o acampamento.
+- **Montanha do Gelo refeita:** penhasco, gruta e um pátio na frente do palácio, com um guardião novo no salão antes da Rainha do Gelo e uma luta nova contra ela.
+- **Dar item a um aliado:** o item não some mais quando um dos dois é quem hospeda a sala.
+- **Barras de vida:** a de um portão ou de uma torre feridos continua na tela quando você chega bem perto.
+- **Mapa:** o minimapa e o mapa grande foram pintados de novo com tudo isso.
+
+## 22/12/2026 (noite)
+
+- **Fim da partida:** a câmera de todos vai para o cristal, que explode antes da tela de vitória ou derrota.
+- **Zoom:** a roda do mouse aproxima e afasta a câmera do herói. Dá para trocar as teclas nas configurações.
+- **Câmera na morte:** o botão direito troca a câmera: seguir um aliado, voar livre por onde o seu reino enxerga ou ficar de olho num herói inimigo à vista.
+- **Tela sem cor:** o mundo perde a cor enquanto você espera para renascer.
+- **Reembolso:** comprou sem querer? Na loja do castelo dá para desfazer a compra por 15 segundos e receber todo o ouro de volta, com a loja ainda aberta. Clique em Reembolsar ou aperte Z.
+- **Tamanho do placar:** escolha entre Pequeno, Médio e Grande, ou ajuste fino. Nos menores, o placar do Tab vai para o alto da tela e não escurece o jogo, para você andar e lutar olhando para ele.
+- **Mudo em cada volume:** Geral, Música, Efeitos, Ambiente e Interface ganharam um botão de mudo, que não mexe no volume escolhido e fica salvo.
+- **Barra de vida do seu herói:** dá para esconder a que fica em cima do personagem e deixar só a do rodapé, em Configurações, Interface.
+- **Objetos do castelo:** cercas, alvos, bonecos, barris, carroça e o resto agora têm colisão. A cerca do treino dá para pular correndo.
+- **Catapulta:** o herói não a atravessa mais, e ela empurra para o lado quem fica na frente.
+- **Montanha do Gelo:** foram fechados os buracos onde o herói ficava preso.
+- **Vilas góticas:** as casas, a capela, a taverna, o moinho e o resto dos vilarejos foram refeitos em estilo sombrio, com um cemitério novo e janelas que acendem à noite.
+- **Muralha externa:** cada reino ganhou uma muralha de um lado ao outro do mapa, com portão na estrada. Depois que a torre externa do reino cai, ela e o portão podem ser derrubados para abrir passagem.
+
 ## 22/12/2026
 
 - **Conta:** agora o jogo pede uma conta, com nome, data de nascimento, e-mail, nick e senha. Os outros jogadores só veem o seu nick, e dá para trocá-lo depois. Marque "Lembrar neste computador" para entrar direto.
