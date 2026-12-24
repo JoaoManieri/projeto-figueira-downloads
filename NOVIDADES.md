@@ -2,6 +2,11 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 23/12/2026 (noite)
+
+- **Ouro da vila:** a renda da vila agora cai direto no cofre do reino dono, a cada segundo. O carregador com o saco de ouro saiu do jogo.
+- **Cercas da vila:** não dá mais para passar por dentro delas. Andando ou correndo contra a cerca, o herói pula; tiros e magias passam entre as ripas. Aldeões e tropas dão a volta pela porteira.
+
 ## 23/12/2026
 
 - **Castelo novo:** o castelo de cada reino foi refeito em pedra escura, com torres de telhado pontudo, um rio em curva em volta e a ponte como entrada. O pátio ganhou praça, jardim com a figueira dourada, loja e ferraria novas, e o salão tem trono, cofre e teto alto.
