@@ -76,7 +76,7 @@ Domínio público (CC0):
   [Low Poly Fantasy Weapon Pack](https://cardinalzebra.itch.io/low-poly-fantasy-weapon-pack)
 - Daniel Andersson: [Medieval Smith Pack](https://opengameart.org/content/medieval-smith-pack)
 
-Parte dos personagens, cajados, chefes, cenários e animações foi criada com o
+Parte dos personagens, armas, chefes, cenários e animações foi criada com o
 [Meshy](https://www.meshy.ai) (Model created with Meshy). Ícones, brasões e parte das ilustrações
 foram gerados com inteligência artificial (ChatGPT, da OpenAI).
 
