@@ -8,14 +8,15 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Espada e escudo:** o botão esquerdo golpeia, e o terceiro golpe da sequência é o mais forte. Segure o direito para erguer o escudo: ele corta boa parte do dano que vem da frente e para os tiros antes de chegarem a quem está atrás. O que cai do céu ou brota do chão, ele não segura.
 - **Fôlego:** cada golpe no escudo gasta a barra que fica embaixo da vida. Se ela acaba, o escudo cai por alguns segundos. Com o escudo erguido, o botão esquerdo dá um empurrão.
 - **Um poder na tecla 1:** o Cavaleiro usa um elemento só, comprado na loja, e o poder sai na hora. A Pedra puxa os inimigos para perto. O Gelo ergue uma passarela para correr por cima da briga. O Raio salta até um inimigo ou um aliado. O Fogo guarda no escudo o dano que segurou e devolve numa explosão.
-- **Marca elemental:** o poder do Cavaleiro deixa o símbolo do elemento em cima do inimigo. Quando um aliado acerta esse inimigo com outro elemento, a marca estoura e o acerto causa mais dano. Mago e Cavaleiro rendem mais juntos.
+- **Marca elemental:** o poder do Cavaleiro deixa o símbolo do elemento em cima do inimigo. Quando um aliado acerta esse inimigo com outro elemento, a marca estoura e o acerto causa 40 de dano a mais. Mago e Cavaleiro rendem mais juntos.
 - **Kits dos chefes:** na forja do castelo, o item de um chefe vira um cajado para o Mago ou uma espada e um escudo novos para o Cavaleiro. São quatro kits, cada um com golpe, passiva e visual próprios.
 - **Ultimates do Cavaleiro (tecla R):** a Arena de Pedra fecha você e os inimigos perto entre paredes. O Inverno Absoluto congela quem está em volta. O Caminho de Lava queima os inimigos numa faixa reta à sua frente. A Queda do Trovão sobe ao céu e cai em um herói que o seu reino esteja vendo no mapa. O amuleto do elemento deixa cada uma maior.
 - **Tela do Cavaleiro:** ele tem quadros próprios para o poder, a ultimate e a passiva, e a ajuda do começo da partida mostra as teclas dele.
 - **Assistência vale ouro:** quem ajuda a derrubar um herói inimigo ganha 40 de ouro, nas duas classes.
 - **Menos tempo preso:** quem acabou de se soltar e é preso de novo fica só metade do tempo. Vale para as duas classes.
 - **Bots das duas classes:** o bot entra com a classe que falta no reino, então sempre que dá há um Mago e um Cavaleiro de cada lado.
-- **Cavaleiro e as cercas:** encostado numa cerca, ele pula ao andar para a frente. O salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
+- **Pulo nas cercas:** parado colado numa cerca ou mureta, o herói agora pula assim que você anda para a frente, nas duas classes.
+- **Cavaleiro e as cercas:** o salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
 
 ## 23/12/2026 (noite)
 
