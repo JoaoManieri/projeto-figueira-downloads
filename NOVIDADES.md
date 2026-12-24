@@ -15,6 +15,7 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Assistência vale ouro:** quem ajuda a derrubar um herói inimigo ganha 40 de ouro, nas duas classes.
 - **Menos tempo preso:** quem acabou de se soltar e é preso de novo fica só metade do tempo. Vale para as duas classes.
 - **Bots das duas classes:** o bot entra com a classe que falta no reino, então sempre que dá há um Mago e um Cavaleiro de cada lado.
+- **Cavaleiro e as cercas:** encostado numa cerca, ele pula ao andar para a frente. O salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
 
 ## 23/12/2026 (noite)
 

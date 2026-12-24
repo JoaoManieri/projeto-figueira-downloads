@@ -5,12 +5,12 @@ castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, 
 
 ## Baixar
 
-**Versão 0.1.0-fbfe07d**, de 24/12/2026
+**Versão 0.1.0-08b6b40**, de 24/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-fbfe07d/figueira-0.1.0-fbfe07d-windows.zip) | 503 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-fbfe07d/figueira-0.1.0-fbfe07d-linux.tar.gz) | 493 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-08b6b40/figueira-0.1.0-08b6b40-windows.zip) | 503 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-08b6b40/figueira-0.1.0-08b6b40-linux.tar.gz) | 493 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -41,6 +41,7 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Assistência vale ouro:** quem ajuda a derrubar um herói inimigo ganha 40 de ouro, nas duas classes.
 - **Menos tempo preso:** quem acabou de se soltar e é preso de novo fica só metade do tempo. Vale para as duas classes.
 - **Bots das duas classes:** o bot entra com a classe que falta no reino, então sempre que dá há um Mago e um Cavaleiro de cada lado.
+- **Cavaleiro e as cercas:** encostado numa cerca, ele pula ao andar para a frente. O salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
 
 ### 23/12/2026 (noite)
 
@@ -54,8 +55,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-0239c272c7a88886b91e9293c981807d0c05403ede9b0e228ea4f0df62f48cbe  figueira-0.1.0-fbfe07d-windows.zip
-9bdcca8ffb38c8cf0a51b934bd7236a98954d36470104959461e4c8693b2ee9f  figueira-0.1.0-fbfe07d-linux.tar.gz
+213d82e13d5c86a4a96dd4059ba27f1876545f30a75bd2c8259f92d3b3fc80db  figueira-0.1.0-08b6b40-windows.zip
+e9487edfb86396571bf6c5b0c58b645bb762ce3abe40a2a76395731659df3a37  figueira-0.1.0-08b6b40-linux.tar.gz
 ```
 
 ## Achou um bug?
