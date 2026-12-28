@@ -3,6 +3,12 @@
 MOBA em terceira pessoa, de 2 contra 2 ou 3 contra 3, numa floresta medieval: dois reinos, torres,
 castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, gratuito, e vai ter bugs.
 
+## Trailer
+
+https://github.com/user-attachments/assets/08c60a8b-5c10-4ee3-8f91-9bce9dae0333
+
+O vídeo começa sem som: ligue no alto-falante do player.
+
 ## Baixar
 
 **Versão 0.1.0-1a8c0c6**, de 24/12/2026
@@ -14,6 +20,15 @@ castelos, tropas e magias que se combinam. É um protótipo em desenvolvimento, 
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
+
+## O jogo em dois minutos
+
+Trailer narrado, com as classes, os elementos, os chefes e o cerco ao castelo:
+
+https://github.com/user-attachments/assets/2498fc76-2612-410f-a3b1-4fc1a7d0870f
+
+<sub>Músicas: Kingsfall e Mjolnir, de Alexander Nakarada ([creatorchords.com](https://creatorchords.com)), licença
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A voz da narração é sintética.</sub>
 
 ## Como abrir
 
