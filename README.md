@@ -28,7 +28,7 @@ Trailer narrado, com as classes, os elementos, os chefes e o cerco ao castelo:
 https://github.com/user-attachments/assets/2498fc76-2612-410f-a3b1-4fc1a7d0870f
 
 <sub>Músicas: Kingsfall e Mjolnir, de Alexander Nakarada ([creatorchords.com](https://creatorchords.com)), licença
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A voz da narração é sintética.</sub>
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), em trechos editados para o trailer. A voz da narração é sintética.</sub>
 
 ## Como abrir
 
