@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-1a8c0c6**, de 24/12/2026
+**Versão 0.1.0-9f81f10**, de 30/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-1a8c0c6/figueira-0.1.0-1a8c0c6-windows.zip) | 503 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-1a8c0c6/figueira-0.1.0-1a8c0c6-linux.tar.gz) | 493 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9f81f10/figueira-0.1.0-9f81f10-windows.zip) | 508 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9f81f10/figueira-0.1.0-9f81f10-linux.tar.gz) | 498 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -43,6 +43,17 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 ## Novidades
 
+### 30/12/2026
+
+- **Bots com três dificuldades:** Fácil, Normal e Difícil. No lobby, quem hospeda escolhe na linha de cada bot; na partida contra bots, você escolhe a dos adversários e a dos aliados. Nenhum deles ganha vida, dano ou ouro a mais: o que muda é a mão e a cabeça.
+- **Bots que jogam o jogo todo:** eles chamam o escudeiro e o mandam de volta, decidem quando vale enfrentar um chefe, emboscam o outro time na volta dele e combinam magias entre si e com você, de Mago ou de Cavaleiro.
+- **Chefe com um bot aliado:** se você vai a um chefe, ele vai junto ou diz por que não vai. O item do chefe é seu, a não ser que você não o queira.
+- **Torres mais fortes:** entrar embaixo da torre inimiga agora custa caro. Contra heróis ela causa 50 de dano a cada meio segundo; as tropas também apanham mais. Espere a sua onda chegar.
+- **Pausa na partida contra bots:** pausar não aumenta mais o tempo para renascer.
+- **Efeitos do Ultra:** a qualidade Ultra ganhou nuvens que mudam de cor com a hora, raios de sol entre as árvores, luz no ar em volta das lanternas à noite, reflexo de verdade nos lagos, neve com ondas e grão, pegadas, poeira nos pés, relevo no chão, desfoque ao virar a câmera depressa e cores de cinema. Cada um liga e desliga em Configurações, aba Vídeo, em "Efeitos do Ultra".
+- **Alto também melhora:** a neve detalhada, o brilho do gelo e da pedra e a poeira nos pés já vêm ligados no Alto. Do Médio para baixo nada muda.
+- **Jogo mais leve:** mais quadros por segundo na batalha, principalmente nos computadores mais fracos, com o mesmo visual.
+
 ### 24/12/2026
 
 - **Cavaleiro, a segunda classe:** agora dá para jogar de armadura, com espada e escudo. Ele chega perto, segura a linha de frente e abre caminho para o Mago. Escolha a classe no Perfil ou na sua linha do lobby, antes de marcar Pronto. Os quatro heróis jogam com as duas classes.
@@ -59,11 +70,6 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Pulo nas cercas:** parado colado numa cerca ou mureta, o herói agora pula assim que você anda para a frente, nas duas classes.
 - **Cavaleiro e as cercas:** o salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
 
-### 23/12/2026 (noite)
-
-- **Ouro da vila:** a renda da vila agora cai direto no cofre do reino dono, a cada segundo. O carregador com o saco de ouro saiu do jogo.
-- **Cercas da vila:** não dá mais para passar por dentro delas. Andando ou correndo contra a cerca, o herói pula; tiros e magias passam entre as ripas. Aldeões e tropas dão a volta pela porteira.
-
 [Ver todas as novidades](NOVIDADES.md)
 
 ## Conferir o download
@@ -71,8 +77,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-e207ef88fa0b16eb3346777a140d761b4253b6212638fea0a0839d2f2abe24f6  figueira-0.1.0-1a8c0c6-windows.zip
-8f1bda2a61bc5c865830cbb42a7fc43e6397a8abb2b9b1752e82f3ca0b69edcc  figueira-0.1.0-1a8c0c6-linux.tar.gz
+fb936b221e2b83b264bad3441ec93ef8b3d41f6423352a45555fb0b5d2e50d7c  figueira-0.1.0-9f81f10-windows.zip
+22111b6fe8bed431d9eb088187378f96238661648753c8971ce63d62abe6c1fd  figueira-0.1.0-9f81f10-linux.tar.gz
 ```
 
 ## Achou um bug?

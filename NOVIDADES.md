@@ -2,6 +2,17 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 30/12/2026
+
+- **Bots com três dificuldades:** Fácil, Normal e Difícil. No lobby, quem hospeda escolhe na linha de cada bot; na partida contra bots, você escolhe a dos adversários e a dos aliados. Nenhum deles ganha vida, dano ou ouro a mais: o que muda é a mão e a cabeça.
+- **Bots que jogam o jogo todo:** eles chamam o escudeiro e o mandam de volta, decidem quando vale enfrentar um chefe, emboscam o outro time na volta dele e combinam magias entre si e com você, de Mago ou de Cavaleiro.
+- **Chefe com um bot aliado:** se você vai a um chefe, ele vai junto ou diz por que não vai. O item do chefe é seu, a não ser que você não o queira.
+- **Torres mais fortes:** entrar embaixo da torre inimiga agora custa caro. Contra heróis ela causa 50 de dano a cada meio segundo; as tropas também apanham mais. Espere a sua onda chegar.
+- **Pausa na partida contra bots:** pausar não aumenta mais o tempo para renascer.
+- **Efeitos do Ultra:** a qualidade Ultra ganhou nuvens que mudam de cor com a hora, raios de sol entre as árvores, luz no ar em volta das lanternas à noite, reflexo de verdade nos lagos, neve com ondas e grão, pegadas, poeira nos pés, relevo no chão, desfoque ao virar a câmera depressa e cores de cinema. Cada um liga e desliga em Configurações, aba Vídeo, em "Efeitos do Ultra".
+- **Alto também melhora:** a neve detalhada, o brilho do gelo e da pedra e a poeira nos pés já vêm ligados no Alto. Do Médio para baixo nada muda.
+- **Jogo mais leve:** mais quadros por segundo na batalha, principalmente nos computadores mais fracos, com o mesmo visual.
+
 ## 24/12/2026
 
 - **Cavaleiro, a segunda classe:** agora dá para jogar de armadura, com espada e escudo. Ele chega perto, segura a linha de frente e abre caminho para o Mago. Escolha a classe no Perfil ou na sua linha do lobby, antes de marcar Pronto. Os quatro heróis jogam com as duas classes.
