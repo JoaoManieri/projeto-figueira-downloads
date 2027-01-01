@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-9789072**, de 31/12/2026
+**Versão 0.1.0-4be6b0d**, de 01/01/2027
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9789072/figueira-0.1.0-9789072-windows.zip) | 536 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9789072/figueira-0.1.0-9789072-linux.tar.gz) | 527 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-4be6b0d/figueira-0.1.0-4be6b0d-windows.zip) | 538 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-4be6b0d/figueira-0.1.0-4be6b0d-linux.tar.gz) | 528 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -42,6 +42,35 @@ https://github.com/user-attachments/assets/2498fc76-2612-410f-a3b1-4fc1a7d0870f
 As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentro do pacote.
 
 ## Novidades
+
+### 01/01/2027
+
+**Aprenda a jogar**
+
+- **Tutoriais das quatro classes:** Mago, Cavaleiro, Peregrino e Assassino, cada um com quatro partes, do primeiro golpe à luta contra outros jogadores. Ele continua de onde você parou.
+- **A guerra:** como se vence uma partida, da primeira onda ao cristal: torres, muralha, catapulta e a noite.
+- **Economia:** de onde vem o ouro e onde gastar: árvore de itens, cofre do reino, escudeiro, reforços, vilarejos e goblins.
+- **Chefes:** os golpes do Golem, do Elemental do Trovão, da Rainha do Gelo e do Dragão, e o caminho do item até a forja.
+- **Armas dos chefes:** as quatro armas da sua classe, usadas na prática.
+
+Estes quatro servem para qualquer classe, em qualquer ordem. Por enquanto, todos os tutoriais são só com texto, sem narração.
+
+**Menu novo**
+
+- **Jogar:** com amigos de um lado, contra bots do outro.
+- **Tutoriais:** todos num lugar só, com o que você já fez e onde parou.
+- **Wiki:** todos os itens, com preço e efeito, e as quatro classes com as habilidades.
+- **Testes:** o campo de treino, as arenas e as bancadas de teste.
+- **De volta ao lugar:** ao sair de um tutorial, de um mapa ou de uma partida contra bots, o menu abre na página de onde você saiu.
+- **O Perfil mudou de lugar:** ele abre pelo seu nome, no canto de cima.
+
+**Com os amigos**
+
+- **Amigos online no lobby:** ao lado do código da sala aparece quem está no jogo agora. Um clique em "Convidar", e o amigo que aceita cai direto na sala, sem código.
+
+**No mapa**
+
+- **Guardião de Pedra mais difícil:** o minotauro da caverna anda mais rápido, emenda golpes em ordem sorteada e corre pela linha no chão atrás de quem foge para trás: saia para o lado. Com metade da vida, ele ruge e acende. Continua deixando o Cinturão de pedra.
 
 ### 31/12/2026
 
@@ -91,17 +120,6 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 As duas classes novas, os itens e vários números ainda estão em teste. Conte o que achou forte ou fraco demais.
 
-### 30/12/2026
-
-- **Bots com três dificuldades:** Fácil, Normal e Difícil. No lobby, quem hospeda escolhe na linha de cada bot; na partida contra bots, você escolhe a dos adversários e a dos aliados. Nenhum deles ganha vida, dano ou ouro a mais: o que muda é a mão e a cabeça.
-- **Bots que jogam o jogo todo:** eles chamam o escudeiro e o mandam de volta, decidem quando vale enfrentar um chefe, emboscam o outro time na volta dele e combinam magias entre si e com você, de Mago ou de Cavaleiro.
-- **Chefe com um bot aliado:** se você vai a um chefe, ele vai junto ou diz por que não vai. O item do chefe é seu, a não ser que você não o queira.
-- **Torres mais fortes:** entrar embaixo da torre inimiga agora custa caro. Contra heróis ela causa 50 de dano a cada meio segundo; as tropas também apanham mais. Espere a sua onda chegar.
-- **Pausa na partida contra bots:** pausar não aumenta mais o tempo para renascer.
-- **Efeitos do Ultra:** a qualidade Ultra ganhou nuvens que mudam de cor com a hora, raios de sol entre as árvores, luz no ar em volta das lanternas à noite, reflexo de verdade nos lagos, neve com ondas e grão, pegadas, poeira nos pés, relevo no chão, desfoque ao virar a câmera depressa e cores de cinema. Cada um liga e desliga em Configurações, aba Vídeo, em "Efeitos do Ultra".
-- **Alto também melhora:** a neve detalhada, o brilho do gelo e da pedra e a poeira nos pés já vêm ligados no Alto. Do Médio para baixo nada muda.
-- **Jogo mais leve:** mais quadros por segundo na batalha, principalmente nos computadores mais fracos, com o mesmo visual.
-
 [Ver todas as novidades](NOVIDADES.md)
 
 ## Conferir o download
@@ -109,8 +127,8 @@ As duas classes novas, os itens e vários números ainda estão em teste. Conte 
 SHA-256 dos arquivos desta versão:
 
 ```
-837a8ae7b9ed2aa52de3a3a235fd44a881e7d022e03e20572f2843a69b975bd0  figueira-0.1.0-9789072-windows.zip
-34b61d7bb4e23c89b5150118f2e754a55f409f1cc8d0cad28de4b2a102ef3518  figueira-0.1.0-9789072-linux.tar.gz
+050ebad9c76708e3d71ae1725e474a8b15da94d65703225e35b58b8276cb387f  figueira-0.1.0-4be6b0d-windows.zip
+a592a24b1a7b9793dbd22f700efbed2e202ff4b805a986d60ff10046f2bd0599  figueira-0.1.0-4be6b0d-linux.tar.gz
 ```
 
 ## Achou um bug?

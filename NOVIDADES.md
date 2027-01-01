@@ -2,6 +2,35 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 01/01/2027
+
+**Aprenda a jogar**
+
+- **Tutoriais das quatro classes:** Mago, Cavaleiro, Peregrino e Assassino, cada um com quatro partes, do primeiro golpe à luta contra outros jogadores. Ele continua de onde você parou.
+- **A guerra:** como se vence uma partida, da primeira onda ao cristal: torres, muralha, catapulta e a noite.
+- **Economia:** de onde vem o ouro e onde gastar: árvore de itens, cofre do reino, escudeiro, reforços, vilarejos e goblins.
+- **Chefes:** os golpes do Golem, do Elemental do Trovão, da Rainha do Gelo e do Dragão, e o caminho do item até a forja.
+- **Armas dos chefes:** as quatro armas da sua classe, usadas na prática.
+
+Estes quatro servem para qualquer classe, em qualquer ordem. Por enquanto, todos os tutoriais são só com texto, sem narração.
+
+**Menu novo**
+
+- **Jogar:** com amigos de um lado, contra bots do outro.
+- **Tutoriais:** todos num lugar só, com o que você já fez e onde parou.
+- **Wiki:** todos os itens, com preço e efeito, e as quatro classes com as habilidades.
+- **Testes:** o campo de treino, as arenas e as bancadas de teste.
+- **De volta ao lugar:** ao sair de um tutorial, de um mapa ou de uma partida contra bots, o menu abre na página de onde você saiu.
+- **O Perfil mudou de lugar:** ele abre pelo seu nome, no canto de cima.
+
+**Com os amigos**
+
+- **Amigos online no lobby:** ao lado do código da sala aparece quem está no jogo agora. Um clique em "Convidar", e o amigo que aceita cai direto na sala, sem código.
+
+**No mapa**
+
+- **Guardião de Pedra mais difícil:** o minotauro da caverna anda mais rápido, emenda golpes em ordem sorteada e corre pela linha no chão atrás de quem foge para trás: saia para o lado. Com metade da vida, ele ruge e acende. Continua deixando o Cinturão de pedra.
+
 ## 31/12/2026
 
 **Classes novas**
