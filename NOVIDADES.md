@@ -2,6 +2,28 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 01/01/2027 (tarde)
+
+**Peregrino**
+
+- **Ergue as tropas caídas:** de noite, as tropas do seu reino que morrem na estrada podem deixar uma marca no chão. Abra a área de cura em cima dela por 1 segundo, e a tropa volta como zumbi, lutando por você até amanhecer. São até 4 de cada vez por reino, e os bots também sabem fazer isso.
+- **Uma cena nova no tutorial**, com narração, ensina a erguer as tropas.
+
+**Armas dos chefes**
+
+- **Ultimates do Assassino e do Peregrino:** cada arma de chefe dessas duas classes dá uma ultimate própria na tecla R, mais forte com o amuleto do mesmo elemento. O tutorial Armas dos chefes ensina todas.
+- **Roupa do elemento:** com a arma de um chefe, a roupa do Assassino e a do Peregrino viram rocha, gelo, brasa ou tempestade. O Assassino ganha braçadeiras de lâminas; o Peregrino, um halo.
+- **Itens nas ultimates:** nas quatro classes, os itens que você compra deixam a ultimate mais forte, e o amuleto do elemento soma mais 20%.
+
+**Cavaleiro**
+
+- **Corrida:** a espada vai baixa, com a ponta para a frente, e não parece mais arrastada.
+
+**Som**
+
+- **Músicas próprias:** dois temas feitos para o jogo tocam no menu principal e, na partida, à noite, fora das lutas.
+- **Tutoriais com narração:** uma voz acompanha você nos tutoriais das quatro classes e nos de A guerra, Economia, Chefes e Armas dos chefes. A legenda continua na tela. O volume fica em Configurações, em "Narração", e dá para ficar só com o texto.
+
 ## 01/01/2027
 
 **Aprenda a jogar**
@@ -12,7 +34,7 @@ O que mudou em cada build, para quem joga. A mais nova fica em cima.
 - **Chefes:** os golpes do Golem, do Elemental do Trovão, da Rainha do Gelo e do Dragão, e o caminho do item até a forja.
 - **Armas dos chefes:** as quatro armas da sua classe, usadas na prática.
 
-Estes quatro servem para qualquer classe, em qualquer ordem. Por enquanto, todos os tutoriais são só com texto, sem narração.
+Estes quatro servem para qualquer classe, em qualquer ordem.
 
 **Menu novo**
 

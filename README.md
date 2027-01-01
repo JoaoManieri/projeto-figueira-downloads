@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-4be6b0d**, de 01/01/2027
+**Versão 0.1.0-630400b**, de 01/01/2027
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-4be6b0d/figueira-0.1.0-4be6b0d-windows.zip) | 538 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-4be6b0d/figueira-0.1.0-4be6b0d-linux.tar.gz) | 528 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-630400b/figueira-0.1.0-630400b-windows.zip) | 564 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-630400b/figueira-0.1.0-630400b-linux.tar.gz) | 554 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -43,6 +43,28 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 ## Novidades
 
+### 01/01/2027 (tarde)
+
+**Peregrino**
+
+- **Ergue as tropas caídas:** de noite, as tropas do seu reino que morrem na estrada podem deixar uma marca no chão. Abra a área de cura em cima dela por 1 segundo, e a tropa volta como zumbi, lutando por você até amanhecer. São até 4 de cada vez por reino, e os bots também sabem fazer isso.
+- **Uma cena nova no tutorial**, com narração, ensina a erguer as tropas.
+
+**Armas dos chefes**
+
+- **Ultimates do Assassino e do Peregrino:** cada arma de chefe dessas duas classes dá uma ultimate própria na tecla R, mais forte com o amuleto do mesmo elemento. O tutorial Armas dos chefes ensina todas.
+- **Roupa do elemento:** com a arma de um chefe, a roupa do Assassino e a do Peregrino viram rocha, gelo, brasa ou tempestade. O Assassino ganha braçadeiras de lâminas; o Peregrino, um halo.
+- **Itens nas ultimates:** nas quatro classes, os itens que você compra deixam a ultimate mais forte, e o amuleto do elemento soma mais 20%.
+
+**Cavaleiro**
+
+- **Corrida:** a espada vai baixa, com a ponta para a frente, e não parece mais arrastada.
+
+**Som**
+
+- **Músicas próprias:** dois temas feitos para o jogo tocam no menu principal e, na partida, à noite, fora das lutas.
+- **Tutoriais com narração:** uma voz acompanha você nos tutoriais das quatro classes e nos de A guerra, Economia, Chefes e Armas dos chefes. A legenda continua na tela. O volume fica em Configurações, em "Narração", e dá para ficar só com o texto.
+
 ### 01/01/2027
 
 **Aprenda a jogar**
@@ -53,7 +75,7 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Chefes:** os golpes do Golem, do Elemental do Trovão, da Rainha do Gelo e do Dragão, e o caminho do item até a forja.
 - **Armas dos chefes:** as quatro armas da sua classe, usadas na prática.
 
-Estes quatro servem para qualquer classe, em qualquer ordem. Por enquanto, todos os tutoriais são só com texto, sem narração.
+Estes quatro servem para qualquer classe, em qualquer ordem.
 
 **Menu novo**
 
@@ -72,54 +94,6 @@ Estes quatro servem para qualquer classe, em qualquer ordem. Por enquanto, todos
 
 - **Guardião de Pedra mais difícil:** o minotauro da caverna anda mais rápido, emenda golpes em ordem sorteada e corre pela linha no chão atrás de quem foge para trás: saia para o lado. Com metade da vida, ele ruge e acende. Continua deixando o Cinturão de pedra.
 
-### 31/12/2026
-
-**Classes novas**
-
-- **Peregrino, a classe de apoio:** um monge com um livro. O botão esquerdo lança uma folha de luz, e segurar o direito abre uma área que cura quem está perto de você. Cada anel vira uma página do livro, nas teclas 1, 2 e 3, e as páginas gastam mana.
-- **Assassino, a classe das duas foices:** à noite ele fica invisível sozinho, e o primeiro golpe de surpresa dói mais. Torres, lanternas e o Peregrino inimigo o revelam. Segure e solte o botão direito para avançar cortando. Cada foice leva um elemento, nas teclas 1 e 2.
-
-**Itens e ferreiro**
-
-- **Árvore de itens:** compre peças baratas e junte-as em itens melhores, até os mais fortes, que mudam o seu jeito de jogar. Alguns têm uma habilidade para usar. São seis espaços, nas teclas 4 a 9.
-- **Largar e pegar itens:** com o inventário aberto, arraste um item para fora da mochila. Qualquer herói, até inimigo, pega com E. Ele some em 60 segundos.
-- **A forja arma o reino inteiro:** quando alguém forja o item de um chefe, cada jogador do reino pega a sua arma no ferreiro, e trocar é de graça.
-
-**Com os amigos**
-
-- **Lista de amigos:** adicione pelo apelido, veja quem está no menu, numa sala ou em partida, e convide para a sua sala com um clique.
-- **Perfil dos amigos:** clique num amigo para ver partidas, vitórias, K/D/A, MVPs, tempo de jogo e o histórico dele. Só os amigos que você aceitou veem o seu.
-- **Criar sala:** este botão toma o lugar de "Buscar jogo". A partida online roda no computador de um de vocês, e os outros entram pelo convite ou pelo código. Quem cria a sala manda nela e pode completar as vagas com bots.
-- **Menos atraso:** quando dá, o jogo liga os jogadores direto ao computador de quem hospeda, e os outros heróis se movem com menos trancos. Dá para desligar a ligação direta em Configurações, aba Interface, em "Rede".
-- **Colegas no minimapa:** os retratos do seu time aparecem em cima do minimapa, e ficam cinza com a contagem até renascer.
-
-**No mapa**
-
-- **Guardião de Pedra:** um mini chefe novo dorme no salão da caverna e deixa o Cinturão de pedra.
-- **Guardião de Gelo mais difícil:** ele anda mais rápido, emenda golpes em ordem sorteada, solta uma onda de gelo em quem só rola para longe e, com metade da vida, ruge e acende as runas.
-- **Torres que avisam:** um círculo no chão mostra o alcance da torre inimiga e fica vermelho quando ela mira em você. A bola de fogo agora segue o alvo, e a vida só cai quando ela chega.
-- **Tropas que revidam:** a tropa que apanha de perto de um herói vira para ele e chama até duas colegas. Afaste-se da estrada, e ela volta ao caminho dela.
-- **Cair de alto machuca:** pular do pátio da montanha do Gelo custa uns 20% da vida. A queda nunca mata, e descer voando ou com uma habilidade continua de graça.
-- **A fonte do castelo cura:** chegue perto da fonte na muralha do seu castelo, fora de combate, para recuperar a vida aos poucos, de graça.
-- **Objetivo na tela:** o topo mostra o que falta derrubar até o cristal, e um aro dourado no mapa marca o que vale a pena agora.
-
-**Heróis e partida**
-
-- **Estamina no rolamento:** a barra cheia dá três rolamentos seguidos e volta aos poucos. Correndo, ela não enche.
-- **Queda do Trovão:** a ultimate do Cavaleiro de Raio agora deixa escolher, lá do céu, em quem cair.
-- **Roupa do Mago acesa:** com a arma de um chefe, os frisos da roupa brilham na cor do elemento.
-- **Poção de vida aos poucos:** ela continua devolvendo 200 de vida, mas agora em 5 segundos. Beba um pouco antes de precisar.
-- **Coração de pedra sem peso:** quem carrega o item do golem anda, corre e rola normalmente.
-- **Renascer demora mais no fim da partida:** até os 10 minutos nada muda; depois o tempo cresce, até 45 segundos.
-
-**Tutorial e menu**
-
-- **Tutorial:** aprenda jogando, no botão "Tutorial" do Início. O do Mago tem quatro capítulos e continua de onde você parou. As outras classes têm um treino curto e uma partida guiada.
-- **Escolha os bots:** clique no retrato de um bot no lobby para trocar o herói dele. Na partida contra bots, "Escolher os bots" define o herói e a classe de cada um.
-- **Esc no Início:** pergunta se você quer fechar o jogo.
-
-As duas classes novas, os itens e vários números ainda estão em teste. Conte o que achou forte ou fraco demais.
-
 [Ver todas as novidades](NOVIDADES.md)
 
 ## Conferir o download
@@ -127,8 +101,8 @@ As duas classes novas, os itens e vários números ainda estão em teste. Conte 
 SHA-256 dos arquivos desta versão:
 
 ```
-050ebad9c76708e3d71ae1725e474a8b15da94d65703225e35b58b8276cb387f  figueira-0.1.0-4be6b0d-windows.zip
-a592a24b1a7b9793dbd22f700efbed2e202ff4b805a986d60ff10046f2bd0599  figueira-0.1.0-4be6b0d-linux.tar.gz
+9d51c56ecc42938ebb732c907730ab02336b6b45ed3a5f3d875e4b6d9926ab55  figueira-0.1.0-630400b-windows.zip
+a11ac23085e1bc0fa399e66dd4e71bf2d1fab193c1a06582b989da58dded7e7e  figueira-0.1.0-630400b-linux.tar.gz
 ```
 
 ## Achou um bug?

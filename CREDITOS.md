@@ -5,6 +5,8 @@ bibliotecas e fontes estão em [LICENCAS.txt](LICENCAS.txt), que também vai den
 
 ## Música
 
+**Tema do Projeto Figueira I e II**, feitas para o jogo com o [Suno](https://suno.com).
+
 **Alexander Nakarada** ([creatorchords.com](https://creatorchords.com)), licença
 [Creative Commons Atribuição 4.0](https://creativecommons.org/licenses/by/4.0/):
 
@@ -27,6 +29,11 @@ Domínio público (CC0), do [OpenGameArt.org](https://opengameart.org):
 - Spring Spring: War Theme
 - MintoDog: Hope (Orchestral battle music)
 - Wolfgang_: Battle Theme
+
+## Narração
+
+A voz dos tutoriais é sintética, de ninguém: gerada com o Chatterbox Multilingual, da Resemble AI (licença MIT), com um timbre feito
+com a Kokoro-82M (licença Apache 2.0).
 
 ## Ícones
 
