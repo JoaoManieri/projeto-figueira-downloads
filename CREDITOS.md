@@ -48,6 +48,12 @@ removido, cores trocadas e tamanho reduzido.
   [MPL 2.0](https://www.mozilla.org/MPL/2.0/). O código-fonte está nesse endereço.
 - [wry](https://github.com/tauri-apps/wry), do projeto Tauri, licença Apache 2.0 ou MIT, e outras
   bibliotecas Rust listadas em LICENCAS.txt.
+- [webrtc-native](https://github.com/godotengine/webrtc-native) 1.2.2, licença MIT. Copyright (c) 2018 Godot Engine.
+  Leva dentro [libdatachannel](https://github.com/paullouisageneau/libdatachannel) e
+  [libjuice](https://github.com/paullouisageneau/libjuice), de Paul-Louis Ageneau, licença
+  [MPL 2.0](https://www.mozilla.org/MPL/2.0/) (o código-fonte está nesses endereços); usrsctp, licença BSD. Copyright (c) 2015
+  Randall Stewart and Michael Tuexen; libsrtp, licença BSD. Copyright (c) 2001-2017 Cisco Systems, Inc.; plog, licença MIT.
+  Copyright (c) 2022 Sergey Podobry; e [Mbed TLS](https://github.com/Mbed-TLS/mbedtls), licença Apache 2.0.
 - Microsoft WebView2 SDK (só no Windows). Copyright (C) Microsoft Corporation.
 - [React](https://react.dev), licença MIT. Copyright (c) Meta Platforms, Inc. and affiliates.
 

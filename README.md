@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-9f81f10**, de 30/12/2026
+**Versão 0.1.0-9789072**, de 31/12/2026
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9f81f10/figueira-0.1.0-9f81f10-windows.zip) | 508 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9f81f10/figueira-0.1.0-9f81f10-linux.tar.gz) | 498 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9789072/figueira-0.1.0-9789072-windows.zip) | 536 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-9789072/figueira-0.1.0-9789072-linux.tar.gz) | 527 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -43,6 +43,54 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 ## Novidades
 
+### 31/12/2026
+
+**Classes novas**
+
+- **Peregrino, a classe de apoio:** um monge com um livro. O botão esquerdo lança uma folha de luz, e segurar o direito abre uma área que cura quem está perto de você. Cada anel vira uma página do livro, nas teclas 1, 2 e 3, e as páginas gastam mana.
+- **Assassino, a classe das duas foices:** à noite ele fica invisível sozinho, e o primeiro golpe de surpresa dói mais. Torres, lanternas e o Peregrino inimigo o revelam. Segure e solte o botão direito para avançar cortando. Cada foice leva um elemento, nas teclas 1 e 2.
+
+**Itens e ferreiro**
+
+- **Árvore de itens:** compre peças baratas e junte-as em itens melhores, até os mais fortes, que mudam o seu jeito de jogar. Alguns têm uma habilidade para usar. São seis espaços, nas teclas 4 a 9.
+- **Largar e pegar itens:** com o inventário aberto, arraste um item para fora da mochila. Qualquer herói, até inimigo, pega com E. Ele some em 60 segundos.
+- **A forja arma o reino inteiro:** quando alguém forja o item de um chefe, cada jogador do reino pega a sua arma no ferreiro, e trocar é de graça.
+
+**Com os amigos**
+
+- **Lista de amigos:** adicione pelo apelido, veja quem está no menu, numa sala ou em partida, e convide para a sua sala com um clique.
+- **Perfil dos amigos:** clique num amigo para ver partidas, vitórias, K/D/A, MVPs, tempo de jogo e o histórico dele. Só os amigos que você aceitou veem o seu.
+- **Criar sala:** este botão toma o lugar de "Buscar jogo". A partida online roda no computador de um de vocês, e os outros entram pelo convite ou pelo código. Quem cria a sala manda nela e pode completar as vagas com bots.
+- **Menos atraso:** quando dá, o jogo liga os jogadores direto ao computador de quem hospeda, e os outros heróis se movem com menos trancos. Dá para desligar a ligação direta em Configurações, aba Interface, em "Rede".
+- **Colegas no minimapa:** os retratos do seu time aparecem em cima do minimapa, e ficam cinza com a contagem até renascer.
+
+**No mapa**
+
+- **Guardião de Pedra:** um mini chefe novo dorme no salão da caverna e deixa o Cinturão de pedra.
+- **Guardião de Gelo mais difícil:** ele anda mais rápido, emenda golpes em ordem sorteada, solta uma onda de gelo em quem só rola para longe e, com metade da vida, ruge e acende as runas.
+- **Torres que avisam:** um círculo no chão mostra o alcance da torre inimiga e fica vermelho quando ela mira em você. A bola de fogo agora segue o alvo, e a vida só cai quando ela chega.
+- **Tropas que revidam:** a tropa que apanha de perto de um herói vira para ele e chama até duas colegas. Afaste-se da estrada, e ela volta ao caminho dela.
+- **Cair de alto machuca:** pular do pátio da montanha do Gelo custa uns 20% da vida. A queda nunca mata, e descer voando ou com uma habilidade continua de graça.
+- **A fonte do castelo cura:** chegue perto da fonte na muralha do seu castelo, fora de combate, para recuperar a vida aos poucos, de graça.
+- **Objetivo na tela:** o topo mostra o que falta derrubar até o cristal, e um aro dourado no mapa marca o que vale a pena agora.
+
+**Heróis e partida**
+
+- **Estamina no rolamento:** a barra cheia dá três rolamentos seguidos e volta aos poucos. Correndo, ela não enche.
+- **Queda do Trovão:** a ultimate do Cavaleiro de Raio agora deixa escolher, lá do céu, em quem cair.
+- **Roupa do Mago acesa:** com a arma de um chefe, os frisos da roupa brilham na cor do elemento.
+- **Poção de vida aos poucos:** ela continua devolvendo 200 de vida, mas agora em 5 segundos. Beba um pouco antes de precisar.
+- **Coração de pedra sem peso:** quem carrega o item do golem anda, corre e rola normalmente.
+- **Renascer demora mais no fim da partida:** até os 10 minutos nada muda; depois o tempo cresce, até 45 segundos.
+
+**Tutorial e menu**
+
+- **Tutorial:** aprenda jogando, no botão "Tutorial" do Início. O do Mago tem quatro capítulos e continua de onde você parou. As outras classes têm um treino curto e uma partida guiada.
+- **Escolha os bots:** clique no retrato de um bot no lobby para trocar o herói dele. Na partida contra bots, "Escolher os bots" define o herói e a classe de cada um.
+- **Esc no Início:** pergunta se você quer fechar o jogo.
+
+As duas classes novas, os itens e vários números ainda estão em teste. Conte o que achou forte ou fraco demais.
+
 ### 30/12/2026
 
 - **Bots com três dificuldades:** Fácil, Normal e Difícil. No lobby, quem hospeda escolhe na linha de cada bot; na partida contra bots, você escolhe a dos adversários e a dos aliados. Nenhum deles ganha vida, dano ou ouro a mais: o que muda é a mão e a cabeça.
@@ -54,22 +102,6 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Alto também melhora:** a neve detalhada, o brilho do gelo e da pedra e a poeira nos pés já vêm ligados no Alto. Do Médio para baixo nada muda.
 - **Jogo mais leve:** mais quadros por segundo na batalha, principalmente nos computadores mais fracos, com o mesmo visual.
 
-### 24/12/2026
-
-- **Cavaleiro, a segunda classe:** agora dá para jogar de armadura, com espada e escudo. Ele chega perto, segura a linha de frente e abre caminho para o Mago. Escolha a classe no Perfil ou na sua linha do lobby, antes de marcar Pronto. Os quatro heróis jogam com as duas classes.
-- **Espada e escudo:** o botão esquerdo golpeia, e o terceiro golpe da sequência é o mais forte. Segure o direito para erguer o escudo: ele corta boa parte do dano que vem da frente e para os tiros antes de chegarem a quem está atrás. O que cai do céu ou brota do chão, ele não segura.
-- **Fôlego:** cada golpe no escudo gasta a barra que fica embaixo da vida. Se ela acaba, o escudo cai por alguns segundos. Com o escudo erguido, o botão esquerdo dá um empurrão.
-- **Um poder na tecla 1:** o Cavaleiro usa um elemento só, comprado na loja, e o poder sai na hora. A Pedra puxa os inimigos para perto. O Gelo ergue uma passarela para correr por cima da briga. O Raio salta até um inimigo ou um aliado. O Fogo guarda no escudo o dano que segurou e devolve numa explosão.
-- **Marca elemental:** o poder do Cavaleiro deixa o símbolo do elemento em cima do inimigo. Quando um aliado acerta esse inimigo com outro elemento, a marca estoura e o acerto causa 40 de dano a mais. Mago e Cavaleiro rendem mais juntos.
-- **Kits dos chefes:** na forja do castelo, o item de um chefe vira um cajado para o Mago ou uma espada e um escudo novos para o Cavaleiro. São quatro kits, cada um com golpe, passiva e visual próprios.
-- **Ultimates do Cavaleiro (tecla R):** a Arena de Pedra fecha você e os inimigos perto entre paredes. O Inverno Absoluto congela quem está em volta. O Caminho de Lava queima os inimigos numa faixa reta à sua frente. A Queda do Trovão sobe ao céu e cai em um herói que o seu reino esteja vendo no mapa. O amuleto do elemento deixa cada uma maior.
-- **Tela do Cavaleiro:** ele tem quadros próprios para o poder, a ultimate e a passiva, e a ajuda do começo da partida mostra as teclas dele.
-- **Assistência vale ouro:** quem ajuda a derrubar um herói inimigo ganha 40 de ouro, nas duas classes.
-- **Menos tempo preso:** quem acabou de se soltar e é preso de novo fica só metade do tempo. Vale para as duas classes.
-- **Bots das duas classes:** o bot entra com a classe que falta no reino, então sempre que dá há um Mago e um Cavaleiro de cada lado.
-- **Pulo nas cercas:** parado colado numa cerca ou mureta, o herói agora pula assim que você anda para a frente, nas duas classes.
-- **Cavaleiro e as cercas:** o salto do Raio e a passarela do Gelo passam por cima dela sem parar no meio, e o empurrão de escudo não acerta mais quem está longe, do outro lado.
-
 [Ver todas as novidades](NOVIDADES.md)
 
 ## Conferir o download
@@ -77,8 +109,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-fb936b221e2b83b264bad3441ec93ef8b3d41f6423352a45555fb0b5d2e50d7c  figueira-0.1.0-9f81f10-windows.zip
-22111b6fe8bed431d9eb088187378f96238661648753c8971ce63d62abe6c1fd  figueira-0.1.0-9f81f10-linux.tar.gz
+837a8ae7b9ed2aa52de3a3a235fd44a881e7d022e03e20572f2843a69b975bd0  figueira-0.1.0-9789072-windows.zip
+34b61d7bb4e23c89b5150118f2e754a55f409f1cc8d0cad28de4b2a102ef3518  figueira-0.1.0-9789072-linux.tar.gz
 ```
 
 ## Achou um bug?
@@ -88,7 +120,16 @@ Não anexe a pasta de registros do jogo: ela tem apelidos, o código da sala e d
 
 Os registros ficam só no seu computador. Ao abrir o menu, o jogo consulta esta página para saber se há
 versão nova. Ao jogar online, o apelido, o herói e os dados da partida
-passam pelo servidor do jogo, que também vê o seu endereço IP.
+passam pelo servidor do jogo, que também vê o seu endereço IP. Numa sala com código, quem hospeda e cada
+amigo se ligam direto quando dá, e um fica sabendo o endereço IP do outro; para isso o jogo consulta um servidor
+da Cloudflare ou do Google. Dá para desligar em **Configurações → Interface → Rede**.
+A sua conta guarda os dados do cadastro e o histórico das suas partidas, com a data, os números e quem jogou
+cada uma. **Os amigos que você aceitou veem os seus números e esse histórico.** Uma partida aparece
+também para quem jogou nela e para os amigos dessas pessoas. Do cadastro, os outros só veem o apelido. A lista de amigos guarda na sua conta quem é seu
+amigo, os pedidos de amizade e quem você bloqueou. Com a conta aberta, o jogo avisa o servidor, sozinho e de
+tempos em tempos, se você está no menu, numa sala ou em partida (no treino e contra bots também). Só os amigos
+que você aceitou veem isso, e só o de agora: o servidor não grava, e ninguém vê quando você abriu o jogo pela última
+vez, só a data das partidas do histórico.
 
 ## Créditos
 

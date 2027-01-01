@@ -2,6 +2,54 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 31/12/2026
+
+**Classes novas**
+
+- **Peregrino, a classe de apoio:** um monge com um livro. O botão esquerdo lança uma folha de luz, e segurar o direito abre uma área que cura quem está perto de você. Cada anel vira uma página do livro, nas teclas 1, 2 e 3, e as páginas gastam mana.
+- **Assassino, a classe das duas foices:** à noite ele fica invisível sozinho, e o primeiro golpe de surpresa dói mais. Torres, lanternas e o Peregrino inimigo o revelam. Segure e solte o botão direito para avançar cortando. Cada foice leva um elemento, nas teclas 1 e 2.
+
+**Itens e ferreiro**
+
+- **Árvore de itens:** compre peças baratas e junte-as em itens melhores, até os mais fortes, que mudam o seu jeito de jogar. Alguns têm uma habilidade para usar. São seis espaços, nas teclas 4 a 9.
+- **Largar e pegar itens:** com o inventário aberto, arraste um item para fora da mochila. Qualquer herói, até inimigo, pega com E. Ele some em 60 segundos.
+- **A forja arma o reino inteiro:** quando alguém forja o item de um chefe, cada jogador do reino pega a sua arma no ferreiro, e trocar é de graça.
+
+**Com os amigos**
+
+- **Lista de amigos:** adicione pelo apelido, veja quem está no menu, numa sala ou em partida, e convide para a sua sala com um clique.
+- **Perfil dos amigos:** clique num amigo para ver partidas, vitórias, K/D/A, MVPs, tempo de jogo e o histórico dele. Só os amigos que você aceitou veem o seu.
+- **Criar sala:** este botão toma o lugar de "Buscar jogo". A partida online roda no computador de um de vocês, e os outros entram pelo convite ou pelo código. Quem cria a sala manda nela e pode completar as vagas com bots.
+- **Menos atraso:** quando dá, o jogo liga os jogadores direto ao computador de quem hospeda, e os outros heróis se movem com menos trancos. Dá para desligar a ligação direta em Configurações, aba Interface, em "Rede".
+- **Colegas no minimapa:** os retratos do seu time aparecem em cima do minimapa, e ficam cinza com a contagem até renascer.
+
+**No mapa**
+
+- **Guardião de Pedra:** um mini chefe novo dorme no salão da caverna e deixa o Cinturão de pedra.
+- **Guardião de Gelo mais difícil:** ele anda mais rápido, emenda golpes em ordem sorteada, solta uma onda de gelo em quem só rola para longe e, com metade da vida, ruge e acende as runas.
+- **Torres que avisam:** um círculo no chão mostra o alcance da torre inimiga e fica vermelho quando ela mira em você. A bola de fogo agora segue o alvo, e a vida só cai quando ela chega.
+- **Tropas que revidam:** a tropa que apanha de perto de um herói vira para ele e chama até duas colegas. Afaste-se da estrada, e ela volta ao caminho dela.
+- **Cair de alto machuca:** pular do pátio da montanha do Gelo custa uns 20% da vida. A queda nunca mata, e descer voando ou com uma habilidade continua de graça.
+- **A fonte do castelo cura:** chegue perto da fonte na muralha do seu castelo, fora de combate, para recuperar a vida aos poucos, de graça.
+- **Objetivo na tela:** o topo mostra o que falta derrubar até o cristal, e um aro dourado no mapa marca o que vale a pena agora.
+
+**Heróis e partida**
+
+- **Estamina no rolamento:** a barra cheia dá três rolamentos seguidos e volta aos poucos. Correndo, ela não enche.
+- **Queda do Trovão:** a ultimate do Cavaleiro de Raio agora deixa escolher, lá do céu, em quem cair.
+- **Roupa do Mago acesa:** com a arma de um chefe, os frisos da roupa brilham na cor do elemento.
+- **Poção de vida aos poucos:** ela continua devolvendo 200 de vida, mas agora em 5 segundos. Beba um pouco antes de precisar.
+- **Coração de pedra sem peso:** quem carrega o item do golem anda, corre e rola normalmente.
+- **Renascer demora mais no fim da partida:** até os 10 minutos nada muda; depois o tempo cresce, até 45 segundos.
+
+**Tutorial e menu**
+
+- **Tutorial:** aprenda jogando, no botão "Tutorial" do Início. O do Mago tem quatro capítulos e continua de onde você parou. As outras classes têm um treino curto e uma partida guiada.
+- **Escolha os bots:** clique no retrato de um bot no lobby para trocar o herói dele. Na partida contra bots, "Escolher os bots" define o herói e a classe de cada um.
+- **Esc no Início:** pergunta se você quer fechar o jogo.
+
+As duas classes novas, os itens e vários números ainda estão em teste. Conte o que achou forte ou fraco demais.
+
 ## 30/12/2026
 
 - **Bots com três dificuldades:** Fácil, Normal e Difícil. No lobby, quem hospeda escolhe na linha de cada bot; na partida contra bots, você escolhe a dos adversários e a dos aliados. Nenhum deles ganha vida, dano ou ouro a mais: o que muda é a mão e a cabeça.
