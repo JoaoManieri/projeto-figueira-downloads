@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-630400b**, de 01/01/2027
+**Versão 0.1.0-fd88502**, de 01/01/2027
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-630400b/figueira-0.1.0-630400b-windows.zip) | 564 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-630400b/figueira-0.1.0-630400b-linux.tar.gz) | 554 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-fd88502/figueira-0.1.0-fd88502-windows.zip) | 564 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-fd88502/figueira-0.1.0-fd88502-linux.tar.gz) | 554 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -43,6 +43,13 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 
 ## Novidades
 
+### 01/01/2027 (noite)
+
+**Tutoriais**
+
+- **As armas dos chefes agora estão no tutorial da sua classe:** depois do Golem, uma parte nova ensina as armas de Fogo, Raio e Gelo, com o golpe e a ultimate de cada uma. Antes era um tutorial separado. Quem já tinha terminado o da classe continua com tudo aberto.
+- **Instruções mais claras:** o texto acompanha o que o seu aliado está fazendo, o inimigo derrotado se levanta no lugar da luta em vez de voltar ao castelo, e a seta não fica mais escondida atrás do quadro.
+
 ### 01/01/2027 (tarde)
 
 **Peregrino**
@@ -65,35 +72,6 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 - **Músicas próprias:** dois temas feitos para o jogo tocam no menu principal e, na partida, à noite, fora das lutas.
 - **Tutoriais com narração:** uma voz acompanha você nos tutoriais das quatro classes e nos de A guerra, Economia, Chefes e Armas dos chefes. A legenda continua na tela. O volume fica em Configurações, em "Narração", e dá para ficar só com o texto.
 
-### 01/01/2027
-
-**Aprenda a jogar**
-
-- **Tutoriais das quatro classes:** Mago, Cavaleiro, Peregrino e Assassino, cada um com quatro partes, do primeiro golpe à luta contra outros jogadores. Ele continua de onde você parou.
-- **A guerra:** como se vence uma partida, da primeira onda ao cristal: torres, muralha, catapulta e a noite.
-- **Economia:** de onde vem o ouro e onde gastar: árvore de itens, cofre do reino, escudeiro, reforços, vilarejos e goblins.
-- **Chefes:** os golpes do Golem, do Elemental do Trovão, da Rainha do Gelo e do Dragão, e o caminho do item até a forja.
-- **Armas dos chefes:** as quatro armas da sua classe, usadas na prática.
-
-Estes quatro servem para qualquer classe, em qualquer ordem.
-
-**Menu novo**
-
-- **Jogar:** com amigos de um lado, contra bots do outro.
-- **Tutoriais:** todos num lugar só, com o que você já fez e onde parou.
-- **Wiki:** todos os itens, com preço e efeito, e as quatro classes com as habilidades.
-- **Testes:** o campo de treino, as arenas e as bancadas de teste.
-- **De volta ao lugar:** ao sair de um tutorial, de um mapa ou de uma partida contra bots, o menu abre na página de onde você saiu.
-- **O Perfil mudou de lugar:** ele abre pelo seu nome, no canto de cima.
-
-**Com os amigos**
-
-- **Amigos online no lobby:** ao lado do código da sala aparece quem está no jogo agora. Um clique em "Convidar", e o amigo que aceita cai direto na sala, sem código.
-
-**No mapa**
-
-- **Guardião de Pedra mais difícil:** o minotauro da caverna anda mais rápido, emenda golpes em ordem sorteada e corre pela linha no chão atrás de quem foge para trás: saia para o lado. Com metade da vida, ele ruge e acende. Continua deixando o Cinturão de pedra.
-
 [Ver todas as novidades](NOVIDADES.md)
 
 ## Conferir o download
@@ -101,8 +79,8 @@ Estes quatro servem para qualquer classe, em qualquer ordem.
 SHA-256 dos arquivos desta versão:
 
 ```
-9d51c56ecc42938ebb732c907730ab02336b6b45ed3a5f3d875e4b6d9926ab55  figueira-0.1.0-630400b-windows.zip
-a11ac23085e1bc0fa399e66dd4e71bf2d1fab193c1a06582b989da58dded7e7e  figueira-0.1.0-630400b-linux.tar.gz
+61ab1a2fb3f49cc24842322ac177fec874503bddb28067e7b579c8c5b6b54b17  figueira-0.1.0-fd88502-windows.zip
+83374e55292ed94d8e5a5c8c7247f3ea23acad9b16593d00972ce199e655df5a  figueira-0.1.0-fd88502-linux.tar.gz
 ```
 
 ## Achou um bug?

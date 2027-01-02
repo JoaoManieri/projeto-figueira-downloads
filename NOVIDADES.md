@@ -2,6 +2,13 @@
 
 O que mudou em cada build, para quem joga. A mais nova fica em cima.
 
+## 01/01/2027 (noite)
+
+**Tutoriais**
+
+- **As armas dos chefes agora estão no tutorial da sua classe:** depois do Golem, uma parte nova ensina as armas de Fogo, Raio e Gelo, com o golpe e a ultimate de cada uma. Antes era um tutorial separado. Quem já tinha terminado o da classe continua com tudo aberto.
+- **Instruções mais claras:** o texto acompanha o que o seu aliado está fazendo, o inimigo derrotado se levanta no lugar da luta em vez de voltar ao castelo, e a seta não fica mais escondida atrás do quadro.
+
 ## 01/01/2027 (tarde)
 
 **Peregrino**
