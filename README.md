@@ -11,12 +11,12 @@ O vídeo começa sem som: ligue no alto-falante do player.
 
 ## Baixar
 
-**Versão 0.1.0-2d8ffeb**, de 02/01/2027
+**Versão 0.1.0-d569466**, de 02/01/2027
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-2d8ffeb/figueira-0.1.0-2d8ffeb-windows.zip) | 565 MB |
-| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-2d8ffeb/figueira-0.1.0-2d8ffeb-linux.tar.gz) | 555 MB |
+| Windows 10 e 11 (64 bits) | [Baixar para Windows](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d569466/figueira-0.1.0-d569466-windows.zip) | 565 MB |
+| Linux (64 bits) | [Baixar para Linux](https://github.com/JoaoManieri/projeto-figueira-downloads/releases/download/0.1.0-d569466/figueira-0.1.0-d569466-linux.tar.gz) | 555 MB |
 
 As versões anteriores mais recentes ficam em [Releases](https://github.com/JoaoManieri/projeto-figueira-downloads/releases). Para jogar juntos, todos
 precisam estar na mesma versão: o jogo baixa a nova sozinho quando você abre o menu.
@@ -79,8 +79,8 @@ As teclas e o passo a passo para jogar com amigos estão no `LEIA-ME.txt`, dentr
 SHA-256 dos arquivos desta versão:
 
 ```
-3b66122d3027a592dd64b1d0f0ad2fc682eb0da969900de54eb59ef87bf6be9b  figueira-0.1.0-2d8ffeb-windows.zip
-577d8541fc336cbfd189c44515ed622d72265072eb1893e2b02f875788c742b1  figueira-0.1.0-2d8ffeb-linux.tar.gz
+20e1aae9393cb284681da181267dd670f8ec01347553b140d74b9bbb292e6f0f  figueira-0.1.0-d569466-windows.zip
+a618348cb16c95f70c616655d95084f7481af3e28cc81cec046ffe4d8be368ae  figueira-0.1.0-d569466-linux.tar.gz
 ```
 
 ## Achou um bug?
